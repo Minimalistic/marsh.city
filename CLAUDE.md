@@ -82,8 +82,8 @@ Email and web DNS records are configured on this domain. **Never suggest DNS cha
 ## Workflow Jason expects
 
 1. Jason: "add a project for X" / "write a post about Y"
-2. Claude: creates the file, commits, pushes
-3. GitHub Actions deploys in ~60s
+2. Claude: creates the file and commits. Every push to `main` is a deploy, so hold `git push` until there's a meaningful batch or Jason says to ship
+3. On push, GitHub Actions deploys in ~60s
 
 Keep responses brief. Jason knows what he asked for.
 
