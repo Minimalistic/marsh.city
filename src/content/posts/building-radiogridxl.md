@@ -47,4 +47,4 @@ When I first wrote this, the open question was Service Worker caching for enviro
 
 The piece still missing is a web-based editor for the profile system, so other organizations can create branded deployments without touching code. That's the next real one.
 
-If you want to try it, there's a [live demo on this site](/radio/). Five taps on the logo opens the settings - the default PIN is empty, just hit enter.
+If you want to try it, there's a [live version at radio.marshworks.dev](https://radio.marshworks.dev/). Five taps on the logo opens the settings - the default PIN is empty, just hit enter.

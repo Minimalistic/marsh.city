@@ -33,10 +33,31 @@ test('the Now page, résumé and homepage showcase say RadioGrid', { skip }, () 
   assert.match(card[0], /class="showcase-title"[^>]*>RadioGrid</)
 })
 
-test('the old /radio.html forwarding page uses the new name', { skip }, () => {
-  const stub = readFileSync(join(DIST, 'radio.html'), 'utf-8')
-  assert.match(stub, /<title>RadioGrid moved<\/title>/)
-  assert.doesNotMatch(stub, /RadioGridXL/)
+// The app is hosted only at radio.marshworks.dev now. Each old address is a
+// forwarding page (Pages can't send a 301): an instant refresh and a canonical
+// naming the same page there, and none of the app left behind.
+const FORWARDS = {
+  'radio.html': 'https://radio.marshworks.dev/',
+  'radio/index.html': 'https://radio.marshworks.dev/',
+  'radio/feedback/index.html': 'https://radio.marshworks.dev/feedback/',
+  'radio/licenses/index.html': 'https://radio.marshworks.dev/licenses/',
+  'radio/privacy/index.html': 'https://radio.marshworks.dev/privacy/',
+}
+
+test('every old radio address forwards to the same page at radio.marshworks.dev', { skip }, () => {
+  for (const [file, url] of Object.entries(FORWARDS)) {
+    const stub = readFileSync(join(DIST, file), 'utf-8')
+    assert.match(stub, /<title>RadioGrid moved<\/title>/, file)
+    assert.ok(stub.includes(`<meta http-equiv="refresh" content="0; url=${url}">`), `${file} refreshes to ${url}`)
+    assert.ok(stub.includes(`<link rel="canonical" href="${url}">`), `${file} names ${url} canonical`)
+    assert.doesNotMatch(stub, /RadioGridXL|<script/, file)
+  }
+})
+
+test('marsh.city no longer hosts the app itself — unhappy path', { skip }, () => {
+  for (const file of ['sw.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png']) {
+    assert.ok(!existsSync(join(DIST, 'radio', file)), `/radio/${file} is gone`)
+  }
 })
 
 test('older writing keeps the name it had — unhappy path', { skip }, () => {
