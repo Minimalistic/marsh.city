@@ -16,11 +16,11 @@
     "test:smoke": "node --test tests/*.test.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.8",
-    "@astrojs/mdx": "8.1.5",
+    "@astrojs/markdown-remark": "7.3.10",
+    "@astrojs/mdx": "8.1.6",
     "@astrojs/rss": "4.0.19",
     "@astrojs/sitemap": "3.7.4",
-    "astro": "7.4.11",
+    "astro": "7.4.13",
     "sharp": "0.35.5"
   },
   "overrides": {
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "openai": "7.55.0",
+    "openai": "7.60.0",
     "playwright": "1.65.0"
   }
 }
