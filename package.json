@@ -19,7 +19,7 @@
     "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/mdx": "8.1.6",
     "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.4",
+    "@astrojs/sitemap": "3.7.6",
     "astro": "7.4.13",
     "sharp": "0.35.5"
   },
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "openai": "7.60.0",
-    "playwright": "1.65.0"
+    "openai": "7.65.0",
+    "playwright": "1.65.1"
   }
 }
