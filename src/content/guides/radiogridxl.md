@@ -1,7 +1,7 @@
 ---
 title: How to use RadioGrid
 description: Open settings, change and add stations, pick a theme, and set it up for someone who just wants to press a button and hear music.
-appVersion: 7.27.0
+appVersion: 7.28.0
 ---
 
 RadioGrid is built for the person listening: big buttons, one per station, nothing else to figure out. Everything you can change is tucked away in a hidden settings panel, so the listener never lands there by accident.
@@ -17,6 +17,22 @@ Tap a station to play it. Tap **Stop**, at the bottom of the screen, to stop it.
 While a station starts, its button says **Starting…**. Once it plays, the button lights up with a speaker mark, and the dot in the top right corner turns green. Tapping the playing station again does no harm: it keeps playing, and the Stop button lights up for a moment to show where to stop it.
 
 If a phone call or another app cuts the radio off, the station goes quiet and its button says **Tap to play**. One tap brings it back. Recordings (a station with a set length, not live radio) carry on from where they stopped when you tap them again.
+
+## First-time setup
+
+![A new radio, with a "Set up this radio" bar above the station buttons](/images/radiogridxl/guide/first-run.webp)
+
+The first time you open RadioGrid, a bar above the stations says **Set up this radio**. The stations under it still play. Tap **Set up** to get the radio ready for someone in three short steps, or **Not now** to put the bar away for good.
+
+![Setup's first step: the stations on this radio, with the Jazz shelf open below them](/images/radiogridxl/guide/setup-stations.webp)
+
+1. **Stations.** The stations already on the radio are listed at the top, each with **Take off**. Below them, tap a shelf such as **Jazz** or **News & talk**, tap a station's play button to hear it, and tap **+ Add**. A radio holds 1 to 8 stations. For a station that isn't on a shelf, finish setup, then [search for it](#find-a-station) from settings.
+2. **Look.** Pick **Standard**, **Low Vision** or **Simplest**. The radio changes behind the step as you pick, so you can see it. There are more choices in settings, under [Make it easier to see and use](#make-it-easier-to-see-and-use).
+3. **Lock.** Hide the Settings button (you'll practise the 5 taps on the logo first), set a 4-digit PIN, or leave both as they are.
+
+**Next** saves the step and goes on; on the last step it says **Finish**. **Skip** goes on without saving that step, and **Back** goes to the step before. If you close setup partway, the steps you saved with Next stay saved, and the bar stays so you can finish later. Setup never starts a station playing.
+
+To go through it again later, open settings and tap **Run setup again** under **Setup**. It starts from what the radio has now.
 
 ## Open settings
 
@@ -223,7 +239,7 @@ The PIN is only included if you tick **Include the PIN**. Anyone with that file 
 
 ### If your radio says it has moved
 
-RadioGrid used to live at marsh.city/radio. It now lives at **radio.marshworks.dev**. A radio set up at the old address shows "This radio has moved" instead of its stations, and no longer plays. Your stations are still saved there, and the browser keeps each address's settings apart, so you carry them across yourself:
+RadioGrid used to live at marsh.city/radio. It now lives at **radio.marshworks.dev**, and the old address sends new visitors there. A radio set up at the old address before the move shows "This radio has moved" instead of its stations, and no longer plays. Your stations are still saved there, and the browser keeps each address's settings apart, so you carry them across yourself:
 
 1. On the radio, open settings. The PIN still works if you set one.
 2. Tap **Export Backup** in the "This radio has moved" card. Tick **Include the PIN** under Backup first if you want it too.

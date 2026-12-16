@@ -83,6 +83,9 @@ flowchart TD
 
 ## Updates
 
+### 2026-12-16
+Released v7.28.0: a new radio offers to set itself up. A bar above the stations says "Set up this radio", and the stations keep playing under it. Three short steps follow: pick stations from the shelves, pick a look, then hide the Settings button or set a PIN. Each step can be skipped, and "Not now" puts the bar away for good; Settings has "Run setup again". The buttons in Settings are blue now too, where on the light theme they were a brown.
+
 ### 2026-11-25
 Released v7.27.0: RadioGrid has a privacy policy now, at radio.marshworks.dev/privacy. It spells out what stays on the device (everything you set up) and the little that leaves it: the station you play connects to that station's server, and a station search goes to the Radio Browser directory. Feedback has its own email address too: radio@marshworks.dev. The browser tab's icon also sits on the app icon's dark background in every theme.
 
