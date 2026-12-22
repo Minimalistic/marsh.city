@@ -5,9 +5,9 @@ status: shipped
 url: https://whatcanhelp.com
 tags: [node, sqlite, express, vanilla-js, claude-api, accessibility, at]
 started: 2026-03-01
-updated: 2026-10-11
+updated: 2026-12-22
 image: /images/whatcanhelp/landing.webp
-imageAlt: WhatCanHelp landing page - wordmark, Find what actually helps tagline, Describe the situation button, and How it works steps
+imageAlt: WhatCanHelp home page with the wordmark, a Find what actually helps tagline, a search box, a Describe your situation link, browse-by-need buttons, and cards for borrowing and funding
 ---
 
 I'm the Director of Technology at Lighthouse Center for Vital Living, a nonprofit in Duluth that serves people with disabilities and older adults. Part of that job is assistive technology: evaluating devices, setting them up for clients, running an AT lending library, and answering colleagues' questions about what works. WhatCanHelp started from a question I kept coming back to: what would it look like if the AT industry had better discovery tools?
@@ -59,11 +59,11 @@ The glossary has more than 130 plain-language definitions, from AAC and switch a
 
 ![WhatCanHelp borrow page titled Borrow Assistive Technology Before You Buy, with a state selector and per-state lending programs listing website, phone, and a verified date](/images/whatcanhelp/borrow.webp)
 
-Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory lists all 56 programs with a phone number, a website and the date each listing was last verified.
+Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory has a phone number for all 56 programs, a website for nearly all of them, and the date each listing was last checked.
 
 ![WhatCanHelp funding directory titled Find Assistive Technology Funding Programs in Your State, with a state selector and links to all 56 states and territories](/images/whatcanhelp/funding.webp)
 
-The funding pages cover the same 56. Each one opens with the AT Act program, then Medicaid, Vocational Rehabilitation, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They're starting points, not coverage advice. The same data feeds the "How to fund this" panels on product pages and the funding section of the PDF report.
+The State Programs pages cover the same 56. They open with a short overview of how the state's programs fit together, then the AT Act program, Medicaid and Vocational Rehabilitation. In most places they also cover a phone equipment program, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They're starting points, not coverage advice. The same data feeds the "How to fund this" panels on product pages and the funding section of the PDF report.
 
 ## Guides and reports
 
@@ -101,6 +101,12 @@ flowchart TD
 </div>
 
 ## Updates
+
+### 2026-12-22
+State Programs pages now open with a short overview of how that state's programs fit together, and in most places they cover a phone equipment program too. Search says when nothing matched exactly, and products from a UK store show an approximate dollar price beside the price in pounds.
+
+### 2026-12-06
+The first monthly [News issue](https://whatcanhelp.com/news/new-this-month-2026-12) is out, covering what's new in assistive technology, grouped by need, with links to the sources.
 
 ### 2026-09-17
 The state funding pages got a rework. Each of the 56 now opens with the state's AT Act program, because that is the one call most people should make first: the staff lend devices, demonstrate them, and know which of the other programs fit. Medicaid, Vocational Rehabilitation, AT financing loans and ABLE follow, each with a plain-language summary, a phone number, TTY where the program publishes one, and questions to ask when you call. Listings are compiled from official program sites, the AT3 Center directory and the ABLE National Resource Center, and each shows when it was last verified. The index is at [whatcanhelp.com/funding](https://whatcanhelp.com/funding).
