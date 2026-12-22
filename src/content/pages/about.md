@@ -4,7 +4,7 @@ description: About Jason Marsh - Director of Technology working in assistive tec
 ---
 
 I'm Jason - Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit in
-Duluth, Minnesota, with 13+ years in IT. I manage infrastructure, lead assistive
+Duluth, Minnesota, with 14 years in IT. I manage infrastructure, lead assistive
 technology services, and run an AT lending library. The people we serve are older
 adults, people with disabilities, and anyone who needs help navigating technology.
 I hold an Assistive Technology Applications Certificate from CSUN.
@@ -19,7 +19,7 @@ SQLite and plain JavaScript, with Python for machine learning and automation.
 
 I've been fascinated with computers since I was a kid - learned to fix them
 because I broke them. Art and design started in my teens, which led to a
-B.S. in Game Art & Design, then time as a concept artist doing noir-style
+B.S. in Video Game Art & Design, then time as a concept artist doing noir-style
 western illustrations. Software came through years of self-teaching after
 that. The whole path still shapes how I work: I think visually, I design
 for the person using the thing, and I see projects through from architecture
