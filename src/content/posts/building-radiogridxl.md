@@ -19,7 +19,7 @@ I'm the Director of Technology at a nonprofit that serves older adults and peopl
 
 A profile system brands and pre-configures the app for each deployment - the version running at Lighthouse Center has curated stations, a locked-down settings panel behind a technician PIN, and large touch targets sized for users who may have limited dexterity or vision.
 
-It's set up on tablets there now for people to try. The feedback so far: people use it. They don't ask for help with it.
+It's set up on tablets there now for people to try. It's also on Google Play, free for anyone.
 
 ## Designing accessibility-first
 
