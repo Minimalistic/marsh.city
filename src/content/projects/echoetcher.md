@@ -1,24 +1,18 @@
 ---
 title: EchoEtcher
-description: Voice memos to structured Obsidian notes - local Whisper transcription piped through a local LLM for formatting, tagging, and organization.
+description: Turned voice memos into clean, tagged Obsidian notes, using Whisper and an LLM running locally.
 status: archived
 repo: https://github.com/Minimalistic/EchoEtcher
 tags: [python, whisper, ollama, obsidian, ai]
-started: 2025-09-01
+started: 2025-02-06
 updated: 2026-11-02
 ---
 
 I do most of my thinking while driving - working through problems, coming up with project ideas, planning next steps. The ideas are there, but capturing them in a usable form is hard, and scrubbing through a raw voice recording later isn't much better.
 
-EchoEtcher watches a folder for audio files, transcribes them with Whisper running locally, processes the transcript through an LLM, and drops a clean, tagged Markdown note into Obsidian.
+EchoEtcher watched a folder for new voice memos and transcribed each one with Whisper, running locally. Then it sent the transcript through Ollama (or optionally Claude) to pull out headings, key points and tags and clean up the prose. The result landed in Obsidian as a Markdown note. It's shelved for now, and this page stays up as a record of how it worked. The repo on GitHub is archived and read-only.
 
-## What it does
-
-Record a voice memo - a thought, a project idea, a problem to work through. EchoEtcher picks it up automatically, transcribes it locally using Whisper, then sends the transcript through Ollama (or optionally Claude) to extract structure: headings, key points, tags, and clean prose. The result lands in Obsidian as a properly formatted note.
-
-For longer recordings, I chunk the audio with overlap to keep context across segments. A custom Whisper prompt guides transcription toward natural, conversational speech - proper punctuation and sentence structure rather than raw dictation output. It handles conversational speech well, though trailing off mid-thought still trips it up occasionally.
-
-## How it works
+## How it worked
 
 ```mermaid
 flowchart LR
@@ -28,9 +22,11 @@ flowchart LR
   D --> E[Obsidian note]
 ```
 
-Python with a file watcher (watchdog) monitoring a configurable directory. Whisper runs locally - it auto-detects CUDA, MPS (Apple Silicon), or falls back to CPU. The processing pipeline supports multiple content types through a modular processor system, so audio and images can be handled differently.
+It was written in Python and designed to run unattended in the background. It used watchdog to watch the folder, checked it on a timer I could adjust, and processed files as they appeared. It could take images as well as audio, and handled each differently. Whisper ran on an NVIDIA GPU if the computer had one and on the CPU if it didn't. Everything stayed local unless the Claude step was turned on.
 
-It runs as a background agent with configurable polling intervals, designed to run unattended and process files as they appear. Everything stays local unless the Claude formatting step is opted into.
+## Long recordings and conversational speech
+
+I split longer recordings into overlapping chunks to keep context from one to the next. A custom Whisper prompt steered the transcription toward natural, conversational speech with proper punctuation and sentence structure. It handled conversational speech well, though trailing off mid-thought still tripped it up occasionally.
 
 ## Updates
 
