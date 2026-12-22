@@ -1,38 +1,37 @@
 ---
 title: MealDeck
-description: Meal planning with smart grocery grouping, hands-free cook mode, and AI recipe adaptation. Winding down.
+description: A meal planning app that friends and family used to share recipes, plan the week and build a grocery list. Now archived.
 status: archived
-url: https://mealdeck.net
 tags: [node, sqlite, express, vanilla-js, claude-api]
 started: 2025-01-01
 updated: 2026-09-28
 image: /images/mealdeck/landing.webp
-imageAlt: MealDeck landing page — recipe mosaic and waitlist call-to-action
+imageAlt: MealDeck landing page showing the recipe mosaic and waitlist call-to-action
 ---
 
-MealDeck started as me seeing what I could get AI to do, and kept growing from there. I built a meal planning app for discovering and sharing recipes, planning meals, and generating grocery lists, used by friends and family. I'm winding it down now.
+MealDeck started as me seeing what I could get AI to do, and kept growing from there. I built a meal planning app for discovering and sharing recipes, planning meals, and generating grocery lists, and friends and family used it. The project is archived now, and mealdeck.net points to this page.
 
 ![MealDeck landing page showing the recipe mosaic and waitlist call-to-action](/images/mealdeck/landing.webp)
 
-## What it does
+![MealDeck recipe collection with featured carousel and new additions](/images/mealdeck/recipes.webp)
 
-**Meal planning** that groups recipes with overlapping ingredients so grocery runs are smaller and less goes to waste. Plan a week of meals and the shopping list builds itself around shared ingredients.
+## Planning around the groceries
+
+The meal planner grouped recipes with overlapping ingredients, to keep grocery runs smaller and waste less. You planned a week of meals and the shopping list came out of that plan.
 
 ![MealDeck weekly meal plan view with month headers, holiday tags, and shopping list access](/images/mealdeck/meal-plan.webp)
 
-**Cook mode** with voice control - hands-free, step-by-step instructions. Say "next" or "back" to navigate, "ingredients" to check the list.
+## Cooking
+
+Cook mode gave step-by-step instructions with voice control, so you could use it hands-free. You said "next" or "back" to move through the steps, and "ingredients" to check the list.
 
 ![MealDeck recipe detail showing ingredients, cook mode button, and serving adjustment](/images/mealdeck/recipe-detail.webp)
 
-**AI recipe adaptation** modifies recipes for dietary needs, ingredient swaps, or serving size changes. The Anthropic API adjusts both the ingredient list and the instructions.
+Recipes could also be adapted for dietary needs, ingredient swaps or a different number of servings. The Anthropic API changed the ingredient list and the instructions together.
 
-**Sharing** - find and share recipes with friends and family, explore what other people are cooking.
+## How it was built
 
-![MealDeck recipe collection with featured carousel and new additions](/images/mealdeck/recipes.webp)
-
-## How it's built
-
-Node.js and Express, SQLite, vanilla JavaScript on the frontend. The Anthropic API powers recipe adaptation and natural language recipe import. No frameworks, no build step.
+MealDeck ran on Node.js and Express with SQLite, and the frontend was vanilla JavaScript with no framework and no build step. The Anthropic API handled recipe adaptation and importing recipes from natural language.
 
 ## Updates
 
