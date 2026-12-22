@@ -1,6 +1,6 @@
 ---
 title: Building a radio app for people who don't want an app
-description: Internet radio built for older adults and people with disabilities - accessibility-first, single-file, in use at a nonprofit.
+description: Internet radio built for older adults and people with disabilities - accessibility-first, single-file, on tablets at a nonprofit for people to try.
 date: 2026-04-09
 tags: [accessibility, vanilla-js, building]
 image: /images/radiogridxl/grid-dark.webp
@@ -19,7 +19,7 @@ I'm the Director of Technology at a nonprofit that serves older adults and peopl
 
 A profile system brands and pre-configures the app for each deployment - the version running at Lighthouse Center has curated stations, a locked-down settings panel behind a technician PIN, and large touch targets sized for users who may have limited dexterity or vision.
 
-It's in use with older adults there now. The feedback so far: people use it. They don't ask for help with it.
+It's set up on tablets there now for people to try. The feedback so far: people use it. They don't ask for help with it.
 
 ## Designing accessibility-first
 

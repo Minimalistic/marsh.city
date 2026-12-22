@@ -1,6 +1,6 @@
 ---
 title: RadioGrid
-description: Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, in use at a nonprofit.
+description: Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, on tablets at a nonprofit for people to try.
 status: shipped
 repo: https://github.com/Marshworks-dev/RadioGrid
 url: https://radio.marshworks.dev/
