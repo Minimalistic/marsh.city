@@ -6,13 +6,13 @@ repo: https://github.com/Marshworks-dev/RadioGrid
 url: https://radio.marshworks.dev/
 tags: [vanilla-js, accessibility, html5, pwa, kiosk]
 started: 2026-03-01
-updated: 2026-11-23
+updated: 2026-12-21
 image: /images/radiogridxl/page/grid.webp
-imageAlt: RadioGrid — two large station buttons filling a dark screen
+imageAlt: RadioGrid - two large station buttons filling a dark screen
 hideTagline: true
 ---
 
-RadioGrid is an internet radio app built for older adults and people with disabilities. Big buttons, no account, no ads, nothing to set up. I built it as a single HTML file with no dependencies, no build step, and no backend, and it's set up on tablets at the nonprofit where I'm the Director of Technology, for people who just want to listen to something without fighting the interface.
+RadioGrid is an internet radio app built for older adults and people with disabilities. Big buttons, no account, no ads, and stations that play before you set anything up. I built it as a single HTML file with no dependencies and no backend, and it's set up on tablets at the nonprofit where I'm the Director of Technology, for people who just want to listen to something without fighting the interface.
 
 ## The interface
 
@@ -20,11 +20,11 @@ RadioGrid is an internet radio app built for older adults and people with disabi
 
 Big buttons, one per station. Tap a station to play it, and tap Stop to stop it. The default dark theme keeps the focus on the station buttons - each one gets an emoji icon, a color, and a subtitle. The layout measures available viewport space and calculates button sizing dynamically, filling the screen whether there's one station or eight.
 
-![Five stations in a grid, each with its own emoji and color, the first spanning the top](/images/radiogridxl/page/grid-full.webp)
+![Five stations in a grid, each with its own emoji and color, three on top and two below](/images/radiogridxl/page/grid-full.webp)
 
-Add more stations and the layout shifts to a grid: two columns on a phone, up to four on a wide screen, with the first station spanning the top row when the count is odd. Each station gets its own color from eight palettes. No media query breakpoints - the grid math is pure viewport calculation.
+Add more stations and the layout shifts to a grid: two columns on an upright phone, up to four on a wide screen. On an upright screen with five or seven stations, the first one spans the top row. Each station gets its own color from eight palettes. No media query breakpoints - the grid math is pure viewport calculation.
 
-![RadioGrid on a phone: the same stations stacked to fill a narrow screen](/images/radiogridxl/page/phone.webp)
+![RadioGrid on a phone: two stations stacked to fill a narrow screen](/images/radiogridxl/page/phone.webp)
 
 ## Playback and controls
 
@@ -34,15 +34,15 @@ When a station is playing, the interface shifts - the active button highlights, 
 
 ## Technician settings
 
-![The settings panel: presets, organization name and themes](/images/radiogridxl/page/settings.webp)
+![The settings panel: the station list, buttons to browse for stations or add one by address, and Apply & Close at the bottom](/images/radiogridxl/page/settings.webp)
 
-Five taps on the logo opens a PIN-protected settings panel - hidden enough that no one's found it by accident yet. A technician can configure everything without exposing that complexity to the end user - theme, text size, volume cap, control mode, accessibility features, and the station list itself. Lockout escalates after failed PIN attempts.
+A new radio shows a Settings button. Once the radio is set up, you can hide the button and set a PIN. With the button hidden, five taps on the logo opens the settings panel, and no one's found it by accident yet. A technician can configure everything without exposing that complexity to the end user - theme, text size, volume cap, control mode, accessibility features, and the station list itself. Lockout escalates after failed PIN attempts.
 
 ## Stream browser
 
 ![The station browser: shelves of hand-picked stations, or a search of the Radio Browser directory](/images/radiogridxl/page/stream-browser.webp)
 
-The stream browser opens on six shelves of stations I picked: Calm & easy, Oldies, Classical, Jazz, News & talk, and Sleep. A script plays every one of them before each release. Past the shelves, it searches the Radio Browser API by name, country, state or region, and mood: Relaxing, Upbeat, Oldies, Classical, Jazz, Country, News & talk, Sports or Faith. Preview a station before adding it. A station arrives with a short name, an icon for its kind of music, a one-line description and a color no other station has, and any of them can be changed.
+The stream browser opens on shelves of stations I picked: Calm & easy, Oldies, Classical, Jazz, Country & gospel, News & talk, and Sleep. A script plays every one of them before each release. Past the shelves, it searches the Radio Browser API by name, country, state or region, and mood: Relaxing, Upbeat, Oldies, Classical, Jazz, Country, News & talk, Sports or Faith. Preview a station before adding it. A station arrives with a short name, an icon for its kind of music, a one-line description and a color no other station has, and any of them can be changed.
 
 ## Accessibility
 
@@ -63,7 +63,7 @@ I designed for older adults and people with disabilities from the start, and it 
 
 ## How it's built
 
-One HTML file. Around 8,000 lines of vanilla HTML, CSS, and JavaScript. Not how anyone would recommend structuring an app, but the constraints justified it. Zero external dependencies. Copy the file to a device, open it in a browser, it works.
+One HTML file. More than 9,000 lines of vanilla HTML, CSS, and JavaScript. Not how anyone would recommend structuring an app, but the constraints justified it. Zero external dependencies. Copy the file to a device, open it in a browser, it works.
 
 A profile system supports branded variants - a build script swaps in custom station lists, logos, and PINs for different deployments. The Lighthouse Center deployment runs as a Docker container. There's also an Android APK build path using Gradle.
 
@@ -83,8 +83,16 @@ flowchart TD
 
 ## Updates
 
+### 2026-12-21
+Released v7.28.2: Jazz 88 KBEM plays again. The station moved its stream to a new address, and a radio that already had it saved switches over by itself.
+
 ### 2026-12-16
 Released v7.28.0: a new radio offers to set itself up. A bar above the stations says "Set up this radio", and the stations keep playing under it. Three short steps follow: pick stations from the shelves, pick a look, then hide the Settings button or set a PIN. Each step can be skipped, and "Not now" puts the bar away for good; Settings has "Run setup again". The buttons in Settings are blue now too, where on the light theme they were a brown.
+
+### 2026-11-30
+RadioGrid is on Google Play for Android, listed as [RadioGrid: Big Button Radio](https://play.google.com/store/apps/details?id=dev.marshworks.radiogrid).
+
+[The guide](/projects/radiogridxl/guide/) has a new section on pinning the radio to a tablet's screen, so the listener can't leave it by accident.
 
 ### 2026-11-25
 Released v7.27.0: RadioGrid has a privacy policy now, at radio.marshworks.dev/privacy. It spells out what stays on the device (everything you set up) and the little that leaves it: the station you play connects to that station's server, and a station search goes to the Radio Browser directory. Feedback has its own email address too: radio@marshworks.dev. The browser tab's icon also sits on the app icon's dark background in every theme.
