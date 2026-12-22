@@ -4,7 +4,7 @@ description: How I solved the ultrawide viewport problem by treating a decorativ
 date: 2026-04-15
 tags: [css, design, building]
 image: /images/posts/frame-normal.webp
-imageAlt: marsh.city at a standard viewport — foliage scene filling the screen
+imageAlt: marsh.city at a standard viewport - foliage scene filling the screen
 ---
 
 This site has a fixed background scene - foliage, animated stars, fireflies drifting through a forest palette. It looks good on a laptop. On a 3440px ultrawide monitor, it fell apart.
@@ -15,15 +15,15 @@ The obvious fix is `max-width` on the content. I already had that. But the fixed
 
 ## The instinct that didn't work
 
-The first thought was to let the visuals scale. Bigger viewport, bigger scene. But decorative backgrounds aren't like content - they have a natural density. A star field that reads as "night sky" at 1200px reads as "seven dots on a dark rectangle" at 3400px. The foliage image had a maximum resolution it could cover before the mask started looking soft.
+The first thought was to let the visuals scale with the viewport. But decorative backgrounds have a natural density. A star field that reads as "night sky" at 1200px reads as "seven dots on a dark rectangle" at 3400px. The foliage image had a maximum resolution it could cover before the mask started looking soft.
 
 The visual layer needed a hard cap. But black bars on the sides of a personal site would look like a projector that hasn't been adjusted.
 
-## A picture frame, not a letterbox
+## A picture frame
 
 ![On an ultrawide monitor, the decorative frame contains the scene - dark green with hatched texture and an inward shadow](/images/posts/frame-ultrawide.webp)
 
-The solution I landed on: treat the capped visual layer as a literal framed scene. Beyond 1200px, the side margins become a decorative frame - dark green surface with a diagonal hatch texture, a bright rim where the frame meets the scene, and an inward-cast shadow selling depth. The whole thing reads as a recessed window into the forest, not a stretched image with awkward margins.
+The solution I landed on was to treat the capped visual layer as a literal framed scene. Beyond 1200px, the side margins become a decorative frame, dark green with a diagonal hatch texture. There's a bright rim where the frame meets the scene, and an inward-cast shadow for depth. The whole thing reads as a recessed window into the forest.
 
 The implementation is a single `div.stage-frame` with two pseudo-elements - one for each side. The frame width is calculated from CSS custom properties:
 
@@ -32,9 +32,9 @@ The implementation is a single `div.stage-frame` with two pseudo-elements - one 
 --stage-inset: max(0px, calc((100vw - var(--stage-max)) / 2));
 ```
 
-On viewports under 1200px, `--stage-inset` resolves to zero and the frame elements have zero width. No media query needed - the frame doesn't exist until there's space for it.
+On viewports under 1200px, `--stage-inset` resolves to zero and the frame elements have zero width, so there's no media query.
 
-The hatch texture is a repeating-linear-gradient at a diagonal. The rim is a 1px border. The depth shadow is an inset box-shadow on the stage-facing edge. Three declarations for the depth illusion. Light mode gets a warm forest green, dark mode drops to near-black with a dimmer rim.
+The hatch texture is a repeating-linear-gradient at a diagonal. The rim is a 3px strip of brighter green. The depth shadow is a box-shadow cast inward from the stage-facing edge. Light mode gets a warm forest green, dark mode drops to near-black with a dimmer rim.
 
 ## Everything else had to respect the boundary
 
@@ -48,10 +48,8 @@ The spawn function got the same awareness - new fireflies only appear within the
 
 ## A side effect I didn't expect
 
-Constraining the visual layer to 1200px actually improved the resize behavior. Previously, the star canvas regenerated all star positions on every resize event - random positions mean the whole constellation shuffles when you drag a window edge. Now the resize handler rescales existing positions proportionally instead of re-randomizing them. The stars slide smoothly during a drag instead of flickering and redistributing. That fix would have been worth doing on its own, but I only noticed it because the frame work forced me to reason about boundary behavior.
+Constraining the visual layer to 1200px improved the resize behavior. Previously, the star canvas picked new random positions for every star on each resize event, so the whole constellation shuffled when you dragged a window edge. Now the resize handler rescales the existing positions proportionally, and the stars slide smoothly during a drag instead of flickering. That fix would have been worth doing on its own, but I only noticed it because the frame work forced me to reason about boundary behavior.
 
 ## The tradeoff
 
-The frame adds one DOM element and about 60 lines of CSS. It's invisible to anyone on a viewport under 1200px, which is most visitors. A fair amount of thought for a narrow use case, but I stare at this site on an ultrawide daily, so it earned the effort.
-
-Decorative fixed backgrounds have a natural scale they work at, and pretending otherwise makes them look worse as screens get bigger.
+The frame adds one DOM element and about 60 lines of CSS. It's invisible to anyone on a viewport under 1200px, which is most visitors. That's a fair amount of thought for a narrow use case, but I stare at this site on an ultrawide daily, so it earned the effort.
