@@ -48,7 +48,7 @@
 44. link: RadioGrid
 45. - internet radio for older adults and people with disabilities, set up on tablets at my organization for clients to try. Large buttons, no accounts or ads, screen-reader support, and low-vision, high-contrast and night themes. Designed a technician-only settings panel so staff set up stations from a curated directory without exposing that complexity to the listener.
 46. link: ButtonGriddle
-47. - visual choice boards for tablets: each button is a photo of the person's own item and a phrase spoken aloud, with a Yes / No / Not sure screen so staff can check understanding. Staff and families build boards in a passcode-protected edit mode. Offline-first with no accounts; everything stays on the device. In beta.
+47. - visual choice boards for tablets: each button is a photo of the person's own item and a phrase spoken aloud, with a Yes / No / Not sure screen so staff can check understanding. Staff and families build boards in a passcode-protected edit mode. Offline-first with no accounts; everything stays on the device. Early prototype.
 48. MCP Servers - custom Model Context Protocol servers connecting Claude agents to self-hosted apps and everyday tools, with guardrails: hooks, sandboxing, approval gates on actions with side effects, and prompt-injection containment. In daily use.
 49. heading level 2: Technical Skills
 50. AI Delivery
@@ -161,7 +161,7 @@
     - listitem:
       - link "ButtonGriddle":
         - /url: /projects/buttongriddle/
-      - text: "- visual choice boards for tablets: each button is a photo of the person's own item and a phrase spoken aloud, with a Yes / No / Not sure screen so staff can check understanding. Staff and families build boards in a passcode-protected edit mode. Offline-first with no accounts; everything stays on the device. In beta."
+      - text: "- visual choice boards for tablets: each button is a photo of the person's own item and a phrase spoken aloud, with a Yes / No / Not sure screen so staff can check understanding. Staff and families build boards in a passcode-protected edit mode. Offline-first with no accounts; everything stays on the device. Early prototype."
     - listitem: "MCP Servers - custom Model Context Protocol servers connecting Claude agents to self-hosted apps and everyday tools, with guardrails: hooks, sandboxing, approval gates on actions with side effects, and prompt-injection containment. In daily use."
   - heading "Technical Skills" [level=2]
   - term: AI Delivery

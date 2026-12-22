@@ -13,7 +13,7 @@
 9. button: Open menu
 10. [main] heading level 1: About
 11. image: Jason Marsh, headshot portrait
-12. I’m Jason - Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit in Duluth, Minnesota, with 13+ years in IT. I manage infrastructure, lead assistive technology services, and run an AT lending library. The people we serve are older adults, people with disabilities, and anyone who needs help navigating technology. I hold an Assistive Technology Applications Certificate from CSUN.
+12. I’m Jason - Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit in Duluth, Minnesota, with 14 years in IT. I manage infrastructure, lead assistive technology services, and run an AT lending library. The people we serve are older adults, people with disabilities, and anyone who needs help navigating technology. I hold an Assistive Technology Applications Certificate from CSUN.
 13. Outside that job I build software on my own time. The biggest is
 14. link: WhatCanHelp
 15. , a free tool for finding assistive technology. Smaller ones: a
@@ -23,7 +23,7 @@
 19. , and
 20. link: tablet choice boards
 21. that speak the button you tap. Most of it is Node, SQLite and plain JavaScript, with Python for machine learning and automation.
-22. I’ve been fascinated with computers since I was a kid - learned to fix them because I broke them. Art and design started in my teens, which led to a B.S. in Game Art & Design, then time as a concept artist doing noir-style western illustrations. Software came through years of self-teaching after that. The whole path still shapes how I work: I think visually, I design for the person using the thing, and I see projects through from architecture to interface.
+22. I’ve been fascinated with computers since I was a kid - learned to fix them because I broke them. Art and design started in my teens, which led to a B.S. in Video Game Art & Design, then time as a concept artist doing noir-style western illustrations. Software came through years of self-teaching after that. The whole path still shapes how I work: I think visually, I design for the person using the thing, and I see projects through from architecture to interface.
 23. For a more detailed look at my experience and skills, check out my
 24. link: resume
 25. .
@@ -71,7 +71,7 @@
 - main:
   - heading "About" [level=1]
   - img "Jason Marsh, headshot portrait"
-  - paragraph: I’m Jason - Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit in Duluth, Minnesota, with 13+ years in IT. I manage infrastructure, lead assistive technology services, and run an AT lending library. The people we serve are older adults, people with disabilities, and anyone who needs help navigating technology. I hold an Assistive Technology Applications Certificate from CSUN.
+  - paragraph: I’m Jason - Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit in Duluth, Minnesota, with 14 years in IT. I manage infrastructure, lead assistive technology services, and run an AT lending library. The people we serve are older adults, people with disabilities, and anyone who needs help navigating technology. I hold an Assistive Technology Applications Certificate from CSUN.
   - paragraph:
     - text: Outside that job I build software on my own time. The biggest is
     - link "WhatCanHelp":
@@ -86,7 +86,7 @@
     - link "tablet choice boards":
       - /url: /projects/buttongriddle/
     - text: that speak the button you tap. Most of it is Node, SQLite and plain JavaScript, with Python for machine learning and automation.
-  - paragraph: "I’ve been fascinated with computers since I was a kid - learned to fix them because I broke them. Art and design started in my teens, which led to a B.S. in Game Art & Design, then time as a concept artist doing noir-style western illustrations. Software came through years of self-teaching after that. The whole path still shapes how I work: I think visually, I design for the person using the thing, and I see projects through from architecture to interface."
+  - paragraph: "I’ve been fascinated with computers since I was a kid - learned to fix them because I broke them. Art and design started in my teens, which led to a B.S. in Video Game Art & Design, then time as a concept artist doing noir-style western illustrations. Software came through years of self-teaching after that. The whole path still shapes how I work: I think visually, I design for the person using the thing, and I see projects through from architecture to interface."
   - paragraph:
     - text: For a more detailed look at my experience and skills, check out my
     - link "resume":

@@ -17,7 +17,7 @@
 13. heading level 2: Framing the scene - what happens past 1200px
 14. April 14, 2026 — How I solved the ultrawide viewport problem by treating a decorative background as a literal framed diorama.
 15. heading level 2: Building a radio app for people who don't want an app
-16. April 8, 2026 — Internet radio built for older adults and people with disabilities - accessibility-first, single-file, in use at a nonprofit.
+16. April 8, 2026 — Internet radio built for older adults and people with disabilities - accessibility-first, single-file, on tablets at a nonprofit for people to try.
 17. [contentinfo] ©
 18. link: Jason Marsh
 19. link: email
@@ -60,7 +60,7 @@
     - heading "Building a radio app for people who don't want an app" [level=2]:
       - link "Building a radio app for people who don't want an app":
         - /url: /posts/building-radiogridxl/
-    - paragraph: April 8, 2026 — Internet radio built for older adults and people with disabilities - accessibility-first, single-file, in use at a nonprofit.
+    - paragraph: April 8, 2026 — Internet radio built for older adults and people with disabilities - accessibility-first, single-file, on tablets at a nonprofit for people to try.
 - contentinfo:
   - text: ©
   - link "Jason Marsh":

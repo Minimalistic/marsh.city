@@ -17,25 +17,27 @@
 13. .
 14. heading level 2: Building
 15. link: WhatCanHelp
-16. is a free site for finding assistive technology. Lately the work has been cleanup: reviewing the text page by page and refining what the site is, so it’s more helpful to the people who use it.
+16. is a free site for finding assistive technology. Lately I’ve been working on the state program pages, which explain how a state’s programs fit together and cover phone equipment. In December I started a monthly News issue on what’s new in assistive technology.
 17. link: RadioGrid
-18. is an internet radio app for older adults and people with disabilities. Recent releases have been about access: a station plays when you say its name with Voice Control, and there’s an optional Settings button for people setting up their own radio by switch, voice or screen reader. The code is now
-19. link: open source on GitHub
-20. , under the GPL.
-21. marsh.city
-22. is this site. I’m rewriting the older pages so they read like me.
-23. heading level 2: Working
-24. Director of Technology at Lighthouse Center for Vital Living, an assistive technology and older adult services nonprofit in Duluth, MN. I handle assistive technology evaluation and the infrastructure, and keep everything running.
-25. heading level 2: Exploring
-26. AI integration and assistive technology roles, on teams building real products with LLMs.
-27. Updated November 2026
-28. [contentinfo] ©
-29. link: Jason Marsh
-30. link: email
-31. link: github
-32. link: linkedin
-33. link: source
-34. link: privacy
+18. is an internet radio app for older adults and people with disabilities. It has its own address now, radio.marshworks.dev, and it’s on
+19. link: Google Play
+20. . Recent releases have been about making it simpler. A second tap on a playing station used to pause it, and now the station keeps playing. A new radio also offers three short setup steps. The code is
+21. link: open source on GitHub
+22. , under the GPL.
+23. marsh.city
+24. is this site. I’m rewriting the older pages so they read like me.
+25. heading level 2: Working
+26. Director of Technology at Lighthouse Center for Vital Living, an assistive technology and older adult services nonprofit in Duluth, MN. I handle assistive technology evaluation and the infrastructure, and keep everything running.
+27. heading level 2: Exploring
+28. AI integration and assistive technology roles, on teams building real products with LLMs.
+29. Updated December 2026
+30. [contentinfo] ©
+31. link: Jason Marsh
+32. link: email
+33. link: github
+34. link: linkedin
+35. link: source
+36. link: privacy
 
 ## Accessibility tree (Playwright WebKit)
 - link "Skip to main content":
@@ -67,12 +69,15 @@
     - strong:
       - link "WhatCanHelp":
         - /url: /projects/whatcanhelp/
-    - text: "is a free site for finding assistive technology. Lately the work has been cleanup: reviewing the text page by page and refining what the site is, so it’s more helpful to the people who use it."
+    - text: is a free site for finding assistive technology. Lately I’ve been working on the state program pages, which explain how a state’s programs fit together and cover phone equipment. In December I started a monthly News issue on what’s new in assistive technology.
   - paragraph:
     - strong:
       - link "RadioGrid":
         - /url: /projects/radiogridxl/
-    - text: "is an internet radio app for older adults and people with disabilities. Recent releases have been about access: a station plays when you say its name with Voice Control, and there’s an optional Settings button for people setting up their own radio by switch, voice or screen reader. The code is now"
+    - text: is an internet radio app for older adults and people with disabilities. It has its own address now, radio.marshworks.dev, and it’s on
+    - link "Google Play":
+      - /url: https://play.google.com/store/apps/details?id=dev.marshworks.radiogrid
+    - text: . Recent releases have been about making it simpler. A second tap on a playing station used to pause it, and now the station keeps playing. A new radio also offers three short setup steps. The code is
     - link "open source on GitHub":
       - /url: https://github.com/Marshworks-dev/RadioGrid
     - text: ", under the GPL."
@@ -83,7 +88,7 @@
   - paragraph: Director of Technology at Lighthouse Center for Vital Living, an assistive technology and older adult services nonprofit in Duluth, MN. I handle assistive technology evaluation and the infrastructure, and keep everything running.
   - heading "Exploring" [level=2]
   - paragraph: AI integration and assistive technology roles, on teams building real products with LLMs.
-  - paragraph: Updated November 2026
+  - paragraph: Updated December 2026
 - contentinfo:
   - text: ©
   - link "Jason Marsh":

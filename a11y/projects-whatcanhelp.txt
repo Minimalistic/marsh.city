@@ -13,7 +13,7 @@
 9. button: Open menu
 10. [main] progressbar: Reading progress
 11. heading level 1: WhatCanHelp
-12. shipped Updated Oct 2026 Written by
+12. shipped Updated Dec 2026 Written by
 13. link: Jason Marsh , resume
 14. A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
 15. link: Visit the live site
@@ -48,9 +48,9 @@
 44. The glossary has more than 130 plain-language definitions, from AAC and switch access to funding programs and credentials like ATP and CLVT. Clicking a term opens a side drawer instead of a new page, and the link to an open term can be shared. Each term page also lists catalog products that use the term. That lookup matches whole words, so OT doesn’t match “robot,” and it ranks products named for the term above ones that only mention it.
 45. heading level 2: Borrowing and funding
 46. image: WhatCanHelp borrow page titled Borrow Assistive Technology Before You Buy, with a state selector and per-state lending programs listing website, phone, and a verified date
-47. Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory lists all 56 programs with a phone number, a website and the date each listing was last verified.
+47. Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory has a phone number for all 56 programs, a website for nearly all of them, and the date each listing was last checked.
 48. image: WhatCanHelp funding directory titled Find Assistive Technology Funding Programs in Your State, with a state selector and links to all 56 states and territories
-49. The funding pages cover the same 56. Each one opens with the AT Act program, then Medicaid, Vocational Rehabilitation, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They’re starting points, not coverage advice. The same data feeds the “How to fund this” panels on product pages and the funding section of the PDF report.
+49. The State Programs pages cover the same 56. They open with a short overview of how the state’s programs fit together, then the AT Act program, Medicaid and Vocational Rehabilitation. In most places they also cover a phone equipment program, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They’re starting points, not coverage advice. The same data feeds the “How to fund this” panels on product pages and the funding section of the PDF report.
 50. heading level 2: Guides and reports
 51. image: WhatCanHelp step-by-step guides index with nine cards, from getting a communication device to sensory regulation
 52. Getting AT is usually a sequence: understand the options, borrow before buying, narrow the list, line up funding, and bring it to the right meeting. The guides walk that sequence for one kind of need at a time. There are nine now, from communication devices to sensory regulation.
@@ -65,25 +65,31 @@
 61. Products are tagged across seven dimensions: need, product type, platform, setup tier, price band, funding eligibility and age range. A product can sit under several needs without being duplicated.
 62. image: WhatCanHelp data pipeline: scrapers feed product data into SQLite, Claude writes descriptions and classifications, then Match uses that data to produce a shortlist and PDF report.
 63. heading level 2: Updates
-64. heading level 3: 2026-09-17
-65. The state funding pages got a rework. Each of the 56 now opens with the state’s AT Act program, because that is the one call most people should make first: the staff lend devices, demonstrate them, and know which of the other programs fit. Medicaid, Vocational Rehabilitation, AT financing loans and ABLE follow, each with a plain-language summary, a phone number, TTY where the program publishes one, and questions to ask when you call. Listings are compiled from official program sites, the AT3 Center directory and the ABLE National Resource Center, and each shows when it was last verified. The index is at
-66. link: whatcanhelp.com/funding
-67. .
-68. heading level 3: 2026-06-15
-69. Three additions around the core recommendation: borrowing, funding, and guided journeys. A borrow directory maps all 56 state and territory AT Act lending programs, so people can try a device before buying it. A funding directory maps the Medicaid, Vocational Rehabilitation, AT Act loan, and ABLE routes for the same 56 jurisdictions, and now drives “How to fund this” panels on products and a funding section in every PDF report. Step-by-step journey guides walk one kind of need (communication, vision, hearing, mobility) through the whole sequence, linking the glossary, lending programs, intake, funding, and report. The catalog grew to 5,502 products across 350+ manufacturers.
-70. heading level 3: 2026-05-25
-71. Pivoted toward a professional audience (AT specialists, SLPs, OTs, educators) without losing the family-and-self-advocate doorway. Intake collapsed from a multi-step checkbox flow into one freeform “Describe the situation” textarea. Catalog grew to 5,060 products from 23 vendors. Detail pages added price, shortlist + share buttons, and a professional-finder callout pointing to RESNA, ASHA ProFind, and State AT Act Programs. Glossary gained a peek drawer with shareable URLs and a reverse “products that use this term” lookup on term pages. Blog posts now ship with hero images and inline product hover previews. Fresh screenshots throughout.
-72. heading level 3: 2026-05-09
-73. Live at WhatCanHelp.com. 3,600+ products from 20 vendors browsable with faceted filters, guided intake, PDF reports, glossary, blog, and accessibility controls. Fresh screenshots and project page revision to match the shipped product.
-74. heading level 3: 2026-04-26
-75. Project page is up. Still in active development - current focus is data cleanup, normalizing product records and testing the intake matching pipeline. Exploring when to publish publicly.
-76. [contentinfo] ©
-77. link: Jason Marsh
-78. link: email
-79. link: github
-80. link: linkedin
-81. link: source
-82. link: privacy
+64. heading level 3: 2026-12-22
+65. State Programs pages now open with a short overview of how that state’s programs fit together, and in most places they cover a phone equipment program too. Search says when nothing matched exactly, and products from a UK store show an approximate dollar price beside the price in pounds.
+66. heading level 3: 2026-12-06
+67. The first monthly
+68. link: News issue
+69. is out, covering what’s new in assistive technology, grouped by need, with links to the sources.
+70. heading level 3: 2026-09-17
+71. The state funding pages got a rework. Each of the 56 now opens with the state’s AT Act program, because that is the one call most people should make first: the staff lend devices, demonstrate them, and know which of the other programs fit. Medicaid, Vocational Rehabilitation, AT financing loans and ABLE follow, each with a plain-language summary, a phone number, TTY where the program publishes one, and questions to ask when you call. Listings are compiled from official program sites, the AT3 Center directory and the ABLE National Resource Center, and each shows when it was last verified. The index is at
+72. link: whatcanhelp.com/funding
+73. .
+74. heading level 3: 2026-06-15
+75. Three additions around the core recommendation: borrowing, funding, and guided journeys. A borrow directory maps all 56 state and territory AT Act lending programs, so people can try a device before buying it. A funding directory maps the Medicaid, Vocational Rehabilitation, AT Act loan, and ABLE routes for the same 56 jurisdictions, and now drives “How to fund this” panels on products and a funding section in every PDF report. Step-by-step journey guides walk one kind of need (communication, vision, hearing, mobility) through the whole sequence, linking the glossary, lending programs, intake, funding, and report. The catalog grew to 5,502 products across 350+ manufacturers.
+76. heading level 3: 2026-05-25
+77. Pivoted toward a professional audience (AT specialists, SLPs, OTs, educators) without losing the family-and-self-advocate doorway. Intake collapsed from a multi-step checkbox flow into one freeform “Describe the situation” textarea. Catalog grew to 5,060 products from 23 vendors. Detail pages added price, shortlist + share buttons, and a professional-finder callout pointing to RESNA, ASHA ProFind, and State AT Act Programs. Glossary gained a peek drawer with shareable URLs and a reverse “products that use this term” lookup on term pages. Blog posts now ship with hero images and inline product hover previews. Fresh screenshots throughout.
+78. heading level 3: 2026-05-09
+79. Live at WhatCanHelp.com. 3,600+ products from 20 vendors browsable with faceted filters, guided intake, PDF reports, glossary, blog, and accessibility controls. Fresh screenshots and project page revision to match the shipped product.
+80. heading level 3: 2026-04-26
+81. Project page is up. Still in active development - current focus is data cleanup, normalizing product records and testing the intake matching pipeline. Exploring when to publish publicly.
+82. [contentinfo] ©
+83. link: Jason Marsh
+84. link: email
+85. link: github
+86. link: linkedin
+87. link: source
+88. link: privacy
 
 ## Accessibility tree (Playwright WebKit)
 - link "Skip to main content":
@@ -107,7 +113,7 @@
   - progressbar "Reading progress"
   - article:
     - heading "WhatCanHelp" [level=1]
-    - text: shipped Updated Oct 2026 Written by
+    - text: shipped Updated Dec 2026 Written by
     - link "Jason Marsh , resume":
       - /url: /resume/
     - paragraph: A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
@@ -162,10 +168,10 @@
     - heading "Borrowing and funding" [level=2]
     - paragraph:
       - img "WhatCanHelp borrow page titled Borrow Assistive Technology Before You Buy, with a state selector and per-state lending programs listing website, phone, and a verified date"
-    - paragraph: Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory lists all 56 programs with a phone number, a website and the date each listing was last verified.
+    - paragraph: Every US state and territory has a federally funded AT Act program, and most lend devices for a few weeks, free or close to it. Trying a device for a month is a much better basis for a decision than a product listing. The borrow directory has a phone number for all 56 programs, a website for nearly all of them, and the date each listing was last checked.
     - paragraph:
       - img "WhatCanHelp funding directory titled Find Assistive Technology Funding Programs in Your State, with a state selector and links to all 56 states and territories"
-    - paragraph: The funding pages cover the same 56. Each one opens with the AT Act program, then Medicaid, Vocational Rehabilitation, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They’re starting points, not coverage advice. The same data feeds the “How to fund this” panels on product pages and the funding section of the PDF report.
+    - paragraph: The State Programs pages cover the same 56. They open with a short overview of how the state’s programs fit together, then the AT Act program, Medicaid and Vocational Rehabilitation. In most places they also cover a phone equipment program, AT financing loans and ABLE accounts, with what each program does and questions to ask when you call. They’re starting points, not coverage advice. The same data feeds the “How to fund this” panels on product pages and the funding section of the PDF report.
     - heading "Guides and reports" [level=2]
     - paragraph:
       - img "WhatCanHelp step-by-step guides index with nine cards, from getting a communication device to sensory regulation"
@@ -184,6 +190,14 @@
     - paragraph: "Products are tagged across seven dimensions: need, product type, platform, setup tier, price band, funding eligibility and age range. A product can sit under several needs without being duplicated."
     - 'img "WhatCanHelp data pipeline: scrapers feed product data into SQLite, Claude writes descriptions and classifications, then Match uses that data to produce a shortlist and PDF report."'
     - heading "Updates" [level=2]
+    - heading "2026-12-22" [level=3]
+    - paragraph: State Programs pages now open with a short overview of how that state’s programs fit together, and in most places they cover a phone equipment program too. Search says when nothing matched exactly, and products from a UK store show an approximate dollar price beside the price in pounds.
+    - heading "2026-12-06" [level=3]
+    - paragraph:
+      - text: The first monthly
+      - link "News issue":
+        - /url: https://whatcanhelp.com/news/new-this-month-2026-12
+      - text: is out, covering what’s new in assistive technology, grouped by need, with links to the sources.
     - heading "2026-09-17" [level=3]
     - paragraph:
       - text: "The state funding pages got a rework. Each of the 56 now opens with the state’s AT Act program, because that is the one call most people should make first: the staff lend devices, demonstrate them, and know which of the other programs fit. Medicaid, Vocational Rehabilitation, AT financing loans and ABLE follow, each with a plain-language summary, a phone number, TTY where the program publishes one, and questions to ask when you call. Listings are compiled from official program sites, the AT3 Center directory and the ABLE National Resource Center, and each shows when it was last verified. The index is at"

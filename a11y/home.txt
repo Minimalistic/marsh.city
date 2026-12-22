@@ -12,11 +12,11 @@
 8. button: Open command palette
 9. button: Open menu
 10. [main] heading level 1: Jason Marsh
-11. Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit.
-12. 13+ years in IT
-13. - infrastructure, assistive technology, and
-14. AI-integrated tools
-15. I design and build end to end.
+11. Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit. I've worked in
+12. IT for 14 years
+13. , the last six in assistive technology. On my own time I build
+14. software that uses AI
+15. . The biggest is WhatCanHelp, a free site for finding assistive technology.
 16. heading level 2: Selected Works
 17. A handful of my favorites.
 18. link: Driftglass Playground
@@ -26,36 +26,36 @@
 22. link: DailyDungeon Playground
 23. heading level 2: Projects
 24. link: View all projects
-25. heading level 3: RadioGrid
+25. heading level 3: WhatCanHelp
 26. shipped live demo
-27. Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, in use at a nonprofit.
-28. updated 3d ago
-29. vanilla-js accessibility html5 pwa kiosk
-30. heading level 3: marsh.city
+27. A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
+28. updated today
+29. node sqlite express vanilla-js claude-api accessibility at
+30. heading level 3: RadioGrid
 31. shipped live demo
-32. A personal site where adding content is a conversation, not a CMS.
-33. updated 7d ago
-34. astro markdown github-actions pwa
-35. heading level 3: EchoEtcher
-36. archived
-37. Voice memos to structured Obsidian notes - local Whisper transcription piped through a local LLM for formatting, tagging, and organization.
-38. updated 15d ago
-39. python whisper ollama obsidian ai
-40. heading level 3: ButtonGriddle
-41. wip live demo
-42. Visual participation support for tablets - customizable choice boards where tapping a photo button speaks it aloud, with a Yes / No / Not sure check screen. Offline-first, everything stays on the device.
-43. updated 21d ago
-44. vanilla-js pwa indexeddb assistive-tech
-45. heading level 3: WhatCanHelp
-46. shipped live demo
-47. A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
+32. Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, on tablets at a nonprofit for people to try.
+33. updated yesterday
+34. vanilla-js accessibility html5 pwa kiosk
+35. heading level 3: PetFeedr
+36. shipped
+37. A Raspberry Pi pet feeder I built for my two cats after the store-bought one wasn't cutting it.
+38. updated 6d ago
+39. python raspberry-pi iot flask pwa
+40. heading level 3: marsh.city
+41. shipped live demo
+42. A personal site where adding content is a conversation, not a CMS.
+43. updated 1mo ago
+44. astro markdown github-actions
+45. heading level 3: EchoEtcher
+46. archived
+47. Turned voice memos into clean, tagged Obsidian notes, using Whisper and an LLM running locally.
 48. updated 1mo ago
-49. node sqlite express vanilla-js claude-api accessibility at
-50. heading level 3: MealDeck
-51. archived live demo
-52. Meal planning with smart grocery grouping, hands-free cook mode, and AI recipe adaptation. Winding down.
+49. python whisper ollama obsidian ai
+50. heading level 3: ButtonGriddle
+51. wip
+52. Choice boards for a tablet that help someone choose, understand and take part in everyday activities.
 53. updated 1mo ago
-54. node sqlite express vanilla-js claude-api
+54. vanilla-js pwa indexeddb assistive-tech
 55. heading level 2: Writing
 56. link: View all posts
 57. heading level 3: 287 commits to the sea
@@ -93,11 +93,11 @@
 - main:
   - heading "Jason Marsh" [level=1]
   - paragraph:
-    - text: Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit.
-    - strong: 13+ years in IT
-    - text: "- infrastructure, assistive technology, and"
-    - strong: AI-integrated tools
-    - text: I design and build end to end.
+    - text: Director of Technology at Lighthouse Center for Vital Living, an assistive technology & older adult services nonprofit. I've worked in
+    - strong: IT for 14 years
+    - text: ", the last six in assistive technology. On my own time I build"
+    - strong: software that uses AI
+    - text: . The biggest is WhatCanHelp, a free site for finding assistive technology.
   - heading "Selected Works" [level=2]
   - paragraph: A handful of my favorites.
   - link "Driftglass Playground":
@@ -114,53 +114,53 @@
   - link "View all projects":
     - /url: /projects/
   - article:
+    - heading "WhatCanHelp" [level=3]:
+      - link "WhatCanHelp":
+        - /url: /projects/whatcanhelp/
+    - text: shipped live demo
+    - paragraph: A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
+    - paragraph: updated today
+    - text: node sqlite express vanilla-js claude-api accessibility at
+  - article:
     - heading "RadioGrid" [level=3]:
       - link "RadioGrid":
         - /url: /projects/radiogridxl/
     - text: shipped live demo
-    - paragraph: Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, in use at a nonprofit.
-    - paragraph: updated 3d ago
+    - paragraph: Internet radio designed for older adults and people with disabilities - zero-dependency, single-file, built with accessibility first, on tablets at a nonprofit for people to try.
+    - paragraph: updated yesterday
     - text: vanilla-js accessibility html5 pwa kiosk
+  - article:
+    - heading "PetFeedr" [level=3]:
+      - link "PetFeedr":
+        - /url: /projects/petfeedr/
+    - text: shipped
+    - paragraph: A Raspberry Pi pet feeder I built for my two cats after the store-bought one wasn't cutting it.
+    - paragraph: updated 6d ago
+    - text: python raspberry-pi iot flask pwa
   - article:
     - heading "marsh.city" [level=3]:
       - link "marsh.city":
         - /url: /projects/marsh-city/
     - text: shipped live demo
     - paragraph: A personal site where adding content is a conversation, not a CMS.
-    - paragraph: updated 7d ago
-    - text: astro markdown github-actions pwa
+    - paragraph: updated 1mo ago
+    - text: astro markdown github-actions
   - article:
     - heading "EchoEtcher" [level=3]:
       - link "EchoEtcher":
         - /url: /projects/echoetcher/
     - text: archived
-    - paragraph: Voice memos to structured Obsidian notes - local Whisper transcription piped through a local LLM for formatting, tagging, and organization.
-    - paragraph: updated 15d ago
+    - paragraph: Turned voice memos into clean, tagged Obsidian notes, using Whisper and an LLM running locally.
+    - paragraph: updated 1mo ago
     - text: python whisper ollama obsidian ai
   - article:
     - heading "ButtonGriddle" [level=3]:
       - link "ButtonGriddle":
         - /url: /projects/buttongriddle/
-    - text: wip live demo
-    - paragraph: Visual participation support for tablets - customizable choice boards where tapping a photo button speaks it aloud, with a Yes / No / Not sure check screen. Offline-first, everything stays on the device.
-    - paragraph: updated 21d ago
+    - text: wip
+    - paragraph: Choice boards for a tablet that help someone choose, understand and take part in everyday activities.
+    - paragraph: updated 1mo ago
     - text: vanilla-js pwa indexeddb assistive-tech
-  - article:
-    - heading "WhatCanHelp" [level=3]:
-      - link "WhatCanHelp":
-        - /url: /projects/whatcanhelp/
-    - text: shipped live demo
-    - paragraph: A free tool for finding assistive technology, borrowing it before you buy, and working out who might pay for it.
-    - paragraph: updated 1mo ago
-    - text: node sqlite express vanilla-js claude-api accessibility at
-  - article:
-    - heading "MealDeck" [level=3]:
-      - link "MealDeck":
-        - /url: /projects/mealdeck/
-    - text: archived live demo
-    - paragraph: Meal planning with smart grocery grouping, hands-free cook mode, and AI recipe adaptation. Winding down.
-    - paragraph: updated 1mo ago
-    - text: node sqlite express vanilla-js claude-api
   - heading "Writing" [level=2]
   - link "View all posts":
     - /url: /posts/

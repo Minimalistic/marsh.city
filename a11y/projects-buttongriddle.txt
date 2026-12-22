@@ -15,23 +15,29 @@
 11. heading level 1: ButtonGriddle
 12. wip Updated Oct 2026 Written by
 13. link: Jason Marsh , resume
-14. link: Visit the live site
-15. ButtonGriddle turns a tablet into a set of choice boards - one per context (meals, activities, clothing) - where each button is a photo and a phrase. Tap a button and the tablet speaks it aloud. A Yes / No / Not sure check screen helps staff confirm understanding in the moment.
-16. image: The Meals board - a grid of colored choice buttons; tapping one speaks it aloud
-17. It supports communication, but it isn’t an AAC or speech-generating app. The goal is easier participation: fewer spoken directions to process, clearer choices, less guessing on both sides. Whoever supports the person - an OT, SLP, teacher, or family member - builds the boards in a passcode-protected edit mode: photos of the person’s actual items, custom phrases, drag-to-arrange grids. Day to day, staff just present choices.
-18. image: The Yes / No / Not sure check screen - three large buttons staff use to confirm understanding
-19. Boards are organized by context, so the tablet opens to a simple list - staff pick the situation, the person picks the choice.
-20. image: The board list - Meals, Drinks & Snacks, Activities, and Comfort context boards
-21. heading level 2: How it’s built
-22. Vanilla JavaScript PWA - no framework, no build step, no server, no dependencies. All storage is IndexedDB on the device, including photos; nothing is collected and there’s no account. Works fully offline after install.
-23. link: Product page →
-24. [contentinfo] ©
-25. link: Jason Marsh
-26. link: email
-27. link: github
-28. link: linkedin
-29. link: source
-30. link: privacy
+14. ButtonGriddle turns a tablet into a set of choice boards, one for each context, like meals, activities or clothing. Each button is a photo and a phrase, and tapping it speaks the phrase aloud. It’s an early prototype, in development, and the web version is no longer available.
+15. image: The Meals board - a grid of colored choice buttons; tapping one speaks it aloud
+16. It supports communication, but it isn’t an AAC or speech-generating app. The goal is easier participation: fewer spoken directions to process, clearer choices, and less guessing on both sides. A Yes / No / Not sure check screen helps staff confirm understanding in the moment.
+17. image: The Yes / No / Not sure check screen - three large buttons staff use to confirm understanding
+18. heading level 2: Setting up the boards
+19. Whoever supports the person builds the boards, whether that’s an OT, an SLP, a teacher or a family member. They work in a passcode-protected edit mode, where they add photos of the person’s actual items, write the phrases and drag the buttons into place.
+20. The tablet opens to a simple list of boards. Staff pick the situation, and the person picks the choice.
+21. image: The board list - Meals, Drinks & Snacks, Activities, and Comfort context boards
+22. heading level 2: How it’s built
+23. The web version was a PWA in vanilla JavaScript, with no framework, build step, server or dependencies. It kept everything on the device in IndexedDB, including photos, and worked fully offline after install. There was no account, and nothing was collected.
+24. The
+25. link: product page
+26. has the current status.
+27. heading level 2: Updates
+28. heading level 3: 2026-10-27
+29. I retired the web version.
+30. [contentinfo] ©
+31. link: Jason Marsh
+32. link: email
+33. link: github
+34. link: linkedin
+35. link: source
+36. link: privacy
 
 ## Accessibility tree (Playwright WebKit)
 - link "Skip to main content":
@@ -58,22 +64,27 @@
     - text: wip Updated Oct 2026 Written by
     - link "Jason Marsh , resume":
       - /url: /resume/
-    - link "Visit the live site":
-      - /url: https://marsh.city/buttongriddle/
-    - paragraph: ButtonGriddle turns a tablet into a set of choice boards - one per context (meals, activities, clothing) - where each button is a photo and a phrase. Tap a button and the tablet speaks it aloud. A Yes / No / Not sure check screen helps staff confirm understanding in the moment.
+    - paragraph: ButtonGriddle turns a tablet into a set of choice boards, one for each context, like meals, activities or clothing. Each button is a photo and a phrase, and tapping it speaks the phrase aloud. It’s an early prototype, in development, and the web version is no longer available.
     - paragraph:
       - img "The Meals board - a grid of colored choice buttons; tapping one speaks it aloud"
-    - paragraph: "It supports communication, but it isn’t an AAC or speech-generating app. The goal is easier participation: fewer spoken directions to process, clearer choices, less guessing on both sides. Whoever supports the person - an OT, SLP, teacher, or family member - builds the boards in a passcode-protected edit mode: photos of the person’s actual items, custom phrases, drag-to-arrange grids. Day to day, staff just present choices."
+    - paragraph: "It supports communication, but it isn’t an AAC or speech-generating app. The goal is easier participation: fewer spoken directions to process, clearer choices, and less guessing on both sides. A Yes / No / Not sure check screen helps staff confirm understanding in the moment."
     - paragraph:
       - img "The Yes / No / Not sure check screen - three large buttons staff use to confirm understanding"
-    - paragraph: Boards are organized by context, so the tablet opens to a simple list - staff pick the situation, the person picks the choice.
+    - heading "Setting up the boards" [level=2]
+    - paragraph: Whoever supports the person builds the boards, whether that’s an OT, an SLP, a teacher or a family member. They work in a passcode-protected edit mode, where they add photos of the person’s actual items, write the phrases and drag the buttons into place.
+    - paragraph: The tablet opens to a simple list of boards. Staff pick the situation, and the person picks the choice.
     - paragraph:
       - img "The board list - Meals, Drinks & Snacks, Activities, and Comfort context boards"
     - heading "How it’s built" [level=2]
-    - paragraph: Vanilla JavaScript PWA - no framework, no build step, no server, no dependencies. All storage is IndexedDB on the device, including photos; nothing is collected and there’s no account. Works fully offline after install.
+    - paragraph: The web version was a PWA in vanilla JavaScript, with no framework, build step, server or dependencies. It kept everything on the device in IndexedDB, including photos, and worked fully offline after install. There was no account, and nothing was collected.
     - paragraph:
-      - link "Product page →":
+      - text: The
+      - link "product page":
         - /url: /buttongriddle/
+      - text: has the current status.
+    - heading "Updates" [level=2]
+    - heading "2026-10-27" [level=3]
+    - paragraph: I retired the web version.
 - contentinfo:
   - text: ©
   - link "Jason Marsh":
