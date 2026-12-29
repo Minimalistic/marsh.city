@@ -21,7 +21,7 @@
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.7",
     "astro": "7.4.14",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "overrides": {
     "sharp": "$sharp",
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "openai": "7.69.0",
+    "openai": "7.72.0",
     "playwright": "1.65.2"
   }
 }
