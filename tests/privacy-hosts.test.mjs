@@ -3,7 +3,8 @@
 // gains a new https:// target (src/scripts, top-level public/*.js, Astro's
 // bundles, inline page/MDX scripts), this fails until the page names it (or the
 // host goes). A host assembled from pieces at runtime would still slip by. That's how the Cloudflare beacon slipped in unnoticed in April.
-// Apps under public/ (radio, dungeon, Tavela...) aren't site pages and aren't scanned.
+// Apps under public/ (dungeon, Tavela...) aren't site pages: only what they load on opening
+// and any font service in their code is checked.
 // Needs `npm run build` first; `npm test` does both.
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -70,6 +71,27 @@ test('the privacy page names every outside host the site sends to', { skip: !bui
   assert.ok(found.has('marshcity.goatcounter.com'), 'the scan should see the page counter')
   const unnamed = [...found].filter(([host]) => !privacy.includes(host)).map(([host, file]) => `${host} (${file.replace(root + '/', '')})`)
   assert.deepEqual(unnamed, [], `name these on /privacy/ or remove them:\n${unnamed.join('\n')}`)
+})
+
+// Outside hosts an app's page loads from, and font services its code can load from.
+export function appHosts(name, source) {
+  const fonts = [...hostsInScript(source)].filter((h) => /(^|\.)fonts?\./.test(h))
+  return new Set([...(name.endsWith('.html') ? hostsLoadedBy(source) : []), ...fonts])
+}
+
+test('the privacy page names every outside host the apps load from', { skip: !built && 'run `npm run build` first' }, () => {
+  const privacy = readFileSync(join(DIST, 'privacy', 'index.html'), 'utf8')
+  const found = new Map()
+  for (const file of files(join(root, 'public'), (n) => /\.(html|m?js)$/.test(n))) {
+    for (const host of appHosts(file, readFileSync(file, 'utf8'))) if (!OWN.has(host)) found.set(host, file.replace(root + '/', ''))
+  }
+  const unnamed = [...found].filter(([host]) => !privacy.includes(host)).map(([host, file]) => `${host} (${file})`)
+  assert.deepEqual(unnamed, [], `name these on /privacy/ or remove them:\n${unnamed.join('\n')}`)
+})
+
+test('unhappy path: a font service in an app is caught, in its page or its code', () => {
+  assert.deepEqual([...appHosts('a.html', '<link href="https://fonts.googleapis.com/css2?family=Geist" rel="stylesheet">')], ['fonts.googleapis.com'])
+  assert.deepEqual([...appHosts('a.js', "link.href = `https://fonts.googleapis.com/css2?family=${f}`; open('https://example.com')")], ['fonts.googleapis.com'])
 })
 
 test('unhappy path: an unnamed third-party script is caught, plain links are not', () => {

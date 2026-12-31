@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 // What src/scripts/count.js sends. tests/privacy-hosts.test.mjs fails if the
 // site's code starts talking to an outside host this page doesn't name.
-const updated = '2026-11-06';
+const updated = '2026-12-31';
 ---
 <Base title="Privacy" description="What marsh.city counts, what it doesn't, and who does the counting.">
   <h1>Privacy</h1>
@@ -33,7 +33,7 @@ const updated = '2026-11-06';
       <li>No cookies, and nothing is stored in your browser for counting.</li>
       <li>No ID that follows you from visit to visit or site to site.</li>
       <li>Your IP address isn't stored, by me or by GoatCounter.</li>
-      <li>Nothing you do inside the apps on this site (the radio, games and tools) is counted.</li>
+      <li>Nothing you do inside the apps on this site (the games and tools) is counted.</li>
       <li>If your browser sends Global Privacy Control or Do Not Track, nothing is counted at all.</li>
     </ul>
 
@@ -41,7 +41,14 @@ const updated = '2026-11-06';
     <p>
       Pages with diagrams load the Mermaid drawing library from jsDelivr at cdn.jsdelivr.net,
       which sees the request the way any web server does.
-      Fonts and everything else come from marsh.city itself, which is hosted on GitHub Pages;
+    </p>
+    <p>
+      Two playground apps use fonts from Google. Driftglass loads them when it opens, and
+      Particul8 loads one when a design uses a Google font. Those requests go to
+      fonts.googleapis.com and fonts.gstatic.com, and Google sees them.
+    </p>
+    <p>
+      Everything else comes from marsh.city itself, which is hosted on GitHub Pages;
       like any web host, GitHub sees each request your browser makes.
     </p>
 
