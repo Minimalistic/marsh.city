@@ -1,0 +1,40 @@
+# Builds the site and runs its tests on every pull request. Pushes to main
+# get the same tests in deploy.yml, before the deploy.
+name: Test
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # Same browser setup as deploy.yml; the reasons are written there.
+      - id: playwright
+        run: echo "version=$(node -p "require('playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+      - run: npx playwright install chromium
+        timeout-minutes: 3
+      - run: node -e "require('playwright').chromium.launch().then((b) => b.close())" || npx playwright install-deps chromium
+        timeout-minutes: 3
+      - run: npm run test:smoke
