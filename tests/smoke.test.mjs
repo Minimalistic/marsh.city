@@ -149,7 +149,8 @@ test('every page loads without JS errors or failed same-origin requests', { skip
 async function enterSceneView(page) {
   await page.click('.nav-menu-btn')
   await page.click('.scene-toggle')
-  await page.waitForTimeout(500) // the fade, then visibility flips
+  // The page is hidden when its fade ends, which takes longer on a busy machine.
+  await page.waitForFunction(() => getComputedStyle(document.querySelector('.layout')).visibility === 'hidden', null, { timeout: 10_000 })
 }
 const sceneState = (page) => page.evaluate(() => ({
   viewing: document.documentElement.classList.contains('is-viewing-scene'),
