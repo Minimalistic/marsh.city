@@ -1,5 +1,5 @@
-# Builds the site and runs its tests on every pull request, before it can be
-# merged. Pushes to main get the same tests in deploy.yml, before the deploy.
+# Builds the site and runs its tests on every pull request. Pushes to main
+# get the same tests in deploy.yml, before the deploy.
 name: Test
 
 on:
@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: 22
