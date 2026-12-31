@@ -61,14 +61,18 @@ export async function visitor(browser) {
   const answer = (handle) => (route) => handle(route).catch((err) => { if (!closing) throw err })
   await context.route('**/*', answer(async (route) => {
     const request = route.request()
-    if (staying && request.isNavigationRequest()) return route.abort('aborted')
     const url = new URL(request.url())
     const entry = { url: url.href, host: url.host, method: request.method(), body: request.postData(), cookie: (await request.allHeaders()).cookie ?? '' }
+    if (staying && request.isNavigationRequest()) {
+      // A plain link is fine to press; one that carries something out is not.
+      if (url.search || entry.method !== 'GET') sent.push(entry)
+      return route.abort('aborted')
+    }
     if (url.origin !== SITE) {
       sent.push(entry)
       return route.fulfill({ status: 200, body: '', headers: { 'set-cookie': 'planted=1' } })
     }
-    if (request.method() !== 'GET') sent.push(entry)
+    if (request.method() !== 'GET' || (staying && url.search)) sent.push(entry)
     const file = builtFile(url.pathname)
     if (!file) return route.fulfill({ status: 404, body: 'not found' })
     return route.fulfill({ status: 200, contentType: TYPES[extname(file)] ?? 'application/octet-stream', body: readFileSync(file) })

@@ -31,6 +31,8 @@ const BREAKERS = {
   'tests/promise-apps-uncounted.test.mjs': [
     { name: 'an app counts being opened', edits: [inHead('dist/driftglass/index.html', `fetch('${COUNT}?p=/driftglass/', { mode: 'no-cors' })`)] },
     { name: 'an app counts a key press, to a host put together as it runs', edits: [inHead('dist/driftglass/index.html', "addEventListener('keydown', () => fetch('https://' + ['stats', 'example', 'com'].join('.') + '/k', { mode: 'no-cors' }))")] },
+    { name: 'an app reports use by sending the page elsewhere', edits: [inHead('dist/driftglass/index.html', "addEventListener('keydown', (e) => { location.href = 'https://stats.example.com/?k=' + e.key })")] },
+    { name: 'an app reports use inside an address on this site', edits: [inHead('dist/driftglass/index.html', "addEventListener('keydown', (e) => fetch('/x?k=' + e.key))")] },
     { name: 'an app reports when someone leaves', edits: [inHead('dist/dungeon/index.html', "addEventListener('pagehide', () => fetch('/api/used', { method: 'POST', keepalive: true, body: 'x' }))")] },
     { name: 'a toy on a site page counts clicks', edits: [inHead('dist/playground/tadpole-pond/index.html', `addEventListener('click', () => fetch('${COUNT}?p=/playground/tadpole-pond/&e=true', { mode: 'no-cors' }))`)] },
     { name: 'an app calls the page counter from deep in its code', edits: [{ file: 'public/dungeon/ui/api.js', find: 'export const API_BASE="/api"', replace: 'navigator.sendBeacon("/x");export const API_BASE="/api"' }] },
